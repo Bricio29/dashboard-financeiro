@@ -1,0 +1,38 @@
+/* src/app/components/account-list/account-list.component.css */
+.account-list-container {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #94A3B8;
+  margin-bottom: 8px;
+  padding: 0 4px;
+}
+
+.accounts {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.account-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 4px;
+  border-radius: 4px;
+}
+
+.account-item:hover {
+  background-color: #334155;
+}
+
+.account-balance {
+  font-weight: 600;
+}
+
+.negative-balance {
+  color: #F87171; /* Vermelho claro */
+}

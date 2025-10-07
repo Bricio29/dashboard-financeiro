@@ -1,0 +1,9 @@
+<div class="category-card-container">
+  <div class="icon-container">
+    <div [innerHTML]="safeIconSvg"></div>
+  </div>
+  <div class="details">
+    <span>{{ category }}</span>
+    <span class="value">{{ value | currency:'BRL' }}</span>
+  </div>
+</div>

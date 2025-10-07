@@ -1,0 +1,76 @@
+/* src/app/app.component.css */
+.dashboard-container {
+  display: grid;
+  padding: 20px;
+  gap: 20px;
+  /* Grid: 1 coluna para sidebar + 4 colunas para conteúdo */
+  grid-template-columns: 280px repeat(4, 1fr);
+  /* Definindo a altura das linhas */
+  grid-template-rows: 140px auto 1fr;
+}
+
+.card {
+  background-color: #181c3b;
+  border-radius: 8px;
+  padding: 24px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Estilos Especiais de Card --- */
+.item-saldo { /* Renomeado para não confundir com a classe interna */
+  background-image: linear-gradient(to right, #f06814, #d33b52);
+}
+.item-entradas, .item-despesas {
+  background-color: #181c3b;
+}
+
+/* --- POSICIONAMENTO EXPLÍCITO DE CADA ITEM NO GRID --- */
+.item-sidebar {
+grid-area: 1 / 1 / 4 / 2;
+background-color: #181c3b;
+border-radius: 10px;
+}
+
+/* Linha 1 */
+.item-saldo { grid-area: 1 / 2 / 2 / 4; }
+.item-entradas { grid-area: 1 / 4 / 2 / 5; }
+.item-despesas { grid-area: 1 / 5 / 2 / 6; }
+
+/* Linha 2 */
+.item-top-entradas { grid-area: 2 / 2 / 3 / 4; }
+.item-top-despesas { grid-area: 2 / 4 / 3 / 6; }
+
+/* Linha 3 (Evolução - vamos usar este espaço para os 4 cards) */
+.item-evolucao { grid-area: 3 / 2 / 4 / 6; } /* Oculto por enquanto */
+
+/* Nova Linha 3 para os 4 cards */
+.item-moradia { grid-area: 3 / 2 / 4 / 3; }
+.item-lazer { grid-area: 3 / 3 / 4 / 4; }
+.item-cartao { grid-area: 3 / 4 / 4 / 5; }
+.item-transporte { grid-area: 3 / 5 / 4 / 6; }
+
+/* Ocultando o card de evolução temporariamente para usar o layout do design original */
+.item-evolucao { display: none; }
+
+
+/* --- Estilos de Conteúdo --- */
+.item-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.sidebar-logo {
+  font-size: 1.5rem; font-weight: bold; text-align: center;
+  padding: 10px 0; letter-spacing: 2px;
+}
+.sidebar-divider {
+  width: 100%; border: none; border-top: 1px solid #334155; margin: -10px 0;
+}
+.card-title {
+  margin-top: 0; margin-bottom: 20px; font-weight: 600; color: #CBD5E1;
+}
+.item-top-entradas, .item-top-despesas {
+  flex-grow: 1;
+}

@@ -1,0 +1,33 @@
+<div class="filters-container">
+  <div class="filter-group">
+    <label for="account-select">Conta</label>
+    <select id="account-select">
+      <option value="all">Todos</option>
+    </select>
+  </div>
+
+  <div class="filter-group">
+    <label>Período</label>
+    <div class="date-range">
+      <input type="date" id="start-date">
+      <input type="date" id="end-date">
+    </div>
+  </div>
+
+  <div class="filter-group">
+    <label for="year-select">Ano</label>
+    <select id="year-select">
+      <option *ngFor="let year of years" [value]="year">{{ year }}</option>
+    </select>
+  </div>
+
+  <div class="filter-group">
+    <label for="month-select">Mês</label>
+    <select id="month-select">
+      <option value="all">Todos</option>
+      <option *ngFor="let month of months" [value]="month">{{ month }}</option>
+    </select>
+  </div>
+
+  <button class="clear-filters-btn">Limpar filtros</button>
+</div>

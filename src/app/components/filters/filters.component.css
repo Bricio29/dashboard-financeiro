@@ -1,0 +1,43 @@
+:host {
+  display: flex; /* Permite que o host ocupe o espaço */
+  flex-direction: column;
+  flex-grow: 1; /* Faz este componente crescer para ocupar o espaço vago na sidebar */
+}
+
+.filters-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1; /* Faz o container interno também crescer */
+}
+
+.filter-group { display: flex; flex-direction: column; gap: 8px; }
+label { font-size: 0.9rem; color: #94A3B8; }
+
+select, input[type="date"] {
+  background-color: #181c3b;
+  color: #E2E8F0;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.date-range { display: flex; gap: 8px; }
+
+.clear-filters-btn {
+  background-color: transparent;
+  color: #E2E8F0;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.2s;
+  /* A mágica para empurrar o botão para baixo */
+  margin-top: auto;
+}
+
+.clear-filters-btn:hover { background-color: #334155; }

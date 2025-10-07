@@ -1,0 +1,14 @@
+<div class="account-list-container">
+  <div class="header">
+    <span>Contas</span>
+    <span>Saldo</span>
+  </div>
+  <ul class="accounts">
+    <li *ngFor="let account of accounts" class="account-item">
+      <span class="account-name">{{ account.name }}</span>
+      <span class="account-balance" [ngClass]="{ 'negative-balance': account.balance < 0 }">
+        {{ account.balance | currency:'BRL' }}
+      </span>
+    </li>
+  </ul>
+</div>

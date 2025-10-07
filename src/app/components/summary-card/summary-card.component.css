@@ -1,0 +1,17 @@
+.card-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.title {
+  font-size: 1rem; /* 16px */
+  color: #94A3B8; /* Cinza mais claro */
+}
+
+.value {
+  font-size: 2.25rem; /* 36px */
+  font-weight: 700;
+  color: #F1F5F9; /* Branco/Cinza bem claro */
+}
